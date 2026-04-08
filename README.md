@@ -201,8 +201,6 @@ The ERI programme is one of the most ambitious private intellectual projects in 
 
 The programme's fundamental limitation is also its defining feature: the conviction that a single algebraic object governs all coordination phenomena. This produces extraordinary breadth (seventy domains mapped onto one curve) at the cost of depth (no single domain is advanced by the mapping).
 
-The path from B− to A as a proof framework, and from A− to A as a research programme, is the same path: **produce a result**. Not a framework, not an identification table, not a mapping — a theorem that a practitioner in one of the mapped domains would recognize as new. One new bound, one confirmed empirical prediction, one proof technique that works where existing techniques do not. The architecture is built. The foundations are sound. The building needs a tenant.
-
 ---
 
 ## References
